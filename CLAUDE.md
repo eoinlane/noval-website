@@ -24,6 +24,7 @@ Repo: https://github.com/eoinlane/noval-website
 Brand guidelines and assets live in `brand/`:
 - `brand-spec.html` — full brand guidelines (open in browser to view)
 - `icon-preview.html` — side-by-side SVG vs PNG logo comparison
+- `letterhead.html` / `noval-letterhead.docx` — official A4 letterhead (wordmark + wave-icon header with gold rule, full legal footer: Noval Consulting Limited, CRO 774257, registered office). HTML version: fill in and Print → Save as PDF (A4). Word version: brand header/footer sit in the page header/footer so they repeat on every page
 - `logo/` — vector logo assets:
   - `noval-icon.svg` — vector logo (traced in Inkscape)
   - `noval-wordmark.svg` / `noval-wordmark-white.svg` — wordmarks
